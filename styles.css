@@ -1,0 +1,14 @@
+body { margin: 0; background: #ffffff; }
+.page {
+  background: #ffffff; color: #111111;
+  font: 400 15px/1.6 proxima-nova, 'Proxima Nova', Montserrat, 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: 0.03em;
+}
+a { color: #111111; text-decoration: none; }
+a:hover { color: #555555; }
+:focus-visible { outline: 2px solid #111111; outline-offset: 4px; }
+footer :focus-visible { outline-color: #ffffff; }
+@media (max-width: 640px) {
+  .site-name { order: -1; flex: 1 0 100%; }
+  .nav-set { gap: 16px !important; letter-spacing: 0.08em; }
+}
