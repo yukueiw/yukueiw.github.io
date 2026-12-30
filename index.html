@@ -27,7 +27,7 @@
 
 <header style="border-bottom: 1px solid #111111">
 <nav aria-label="Main" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em">
-<div class="nav-set" style="flex: 1 1 0; display: flex; gap: 32px"><a href="#work" style="display: inline-flex; align-items: center; min-height: 44px">WORK</a><a href="#newsletter" style="display: inline-flex; align-items: center; min-height: 44px">NEWSLETTER</a></div>
+<div class="nav-set" style="flex: 1 1 0; display: flex; gap: 32px"><a href="#work" style="display: inline-flex; align-items: center; min-height: 44px">WORK</a><a href="#writing" style="display: inline-flex; align-items: center; min-height: 44px">WRITING</a></div>
 <a class="site-name" href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; justify-content: center; font-family: Georgia, Gelasio, serif; font-weight: 400; font-size: 24px; letter-spacing: 0.05em; white-space: nowrap">Yu Kuei the Analyst</a>
 <div class="nav-set" style="flex: 1 1 0; display: flex; justify-content: flex-end; gap: 32px"><a href="#about" style="display: inline-flex; align-items: center; min-height: 44px">ABOUT</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px">CONTACT</a></div>
 </nav>
@@ -89,23 +89,36 @@
 </div>
 </section>
 
-<!-- newsletter:start -->
-<section id="newsletter" style="border-top: 1px solid #111111">
-<div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 64px 32px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px 64px">
-<div style="min-width: 0; max-width: 480px">
-<h2 style="margin: 0 0 16px; font-family: Georgia, Gelasio, serif; font-weight: 400; font-size: 32px; line-height: 1.33; letter-spacing: 0.05em">Newsletter</h2>
-<p style="margin: 0 0 12px; font-size: 16px; color: #333333"><strong style="font-weight: 500; color: #111111">Said &amp; Done.</strong> A daily look at the economy, what the President said beside what is official, and what politicians reported trading.</p>
-<a href="newsletter/index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-decoration: underline; text-underline-offset: 4px">ALL ISSUES</a>
-</div>
+<section id="writing" style="border-top: 1px solid #111111; background: #f6f6f6">
+<div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 64px 32px 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px 64px">
 <div style="min-width: 0">
-<a href="newsletter/2026-12-29.html" style="display: block; padding-bottom: 28px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.1em; color: #666666">LATEST ISSUE · DECEMBER 29, 2026</span>
-<h3 style="margin: 8px 0 12px; font-family: Georgia, Gelasio, serif; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: 0.03em">The 10-year yield climbs to 5.06%. Iran turns down direct talks</h3>
-<p style="margin: 0 0 8px; color: #444444">The US government is paying more to borrow. The 10-year Treasury yield rose to 5.06%, and a sale of 7-year notes drew the weakest demand for that maturity since 2021.</p>
-<span style="display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-decoration: underline; text-underline-offset: 4px">READ THE ISSUE</span></a>
+<h2 style="margin: 0 0 12px; font-family: Georgia, Gelasio, serif; font-weight: 400; font-size: 32px; line-height: 1.33; letter-spacing: 0.05em">Writing</h2>
+<p style="margin: 0 0 12px; max-width: 380px; color: #444444">Said &amp; Done, my daily newsletter on the economy and politics, plus short notes on supply chain and the things I'm learning.</p>
+<a href="newsletter/index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-decoration: underline; text-underline-offset: 4px">ALL NEWSLETTER ISSUES</a>
 </div>
+<!-- One row per type of writing, showing only its latest piece. When a type gets its first piece, copy the newsletter row's link and label. -->
+<ul style="list-style: none; margin: 0; padding: 0; min-width: 0">
+<!-- latest-issue:start (for a new issue, change only the link, headline and date in this row) -->
+<li id="newsletter"><a href="newsletter/2026-12-29.html" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #cccccc">
+<span style="flex: 0 1 auto; font-family: Georgia, Gelasio, serif; font-size: 19px; line-height: 1.4; letter-spacing: 0.04em">The 10-year yield climbs to 5.06%. Iran turns down direct talks</span>
+<span style="font-size: 12px; letter-spacing: 0.05em; color: #555555">Newsletter · Dec 29</span>
+</a></li>
+<!-- latest-issue:end -->
+<li style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #cccccc">
+<span style="flex: 0 1 auto; font-family: Georgia, Gelasio, serif; font-size: 19px; line-height: 1.4; letter-spacing: 0.04em; color: #666666">Supply chain</span>
+<span style="font-size: 12px; letter-spacing: 0.05em; color: #555555">Coming soon</span>
+</li>
+<li style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #cccccc">
+<span style="flex: 0 1 auto; font-family: Georgia, Gelasio, serif; font-size: 19px; line-height: 1.4; letter-spacing: 0.04em; color: #666666">Study notes</span>
+<span style="font-size: 12px; letter-spacing: 0.05em; color: #555555">Coming soon</span>
+</li>
+<li style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid #cccccc">
+<span style="flex: 0 1 auto; font-family: Georgia, Gelasio, serif; font-size: 19px; line-height: 1.4; letter-spacing: 0.04em; color: #666666">Build log</span>
+<span style="font-size: 12px; letter-spacing: 0.05em; color: #555555">Coming soon</span>
+</li>
+</ul>
 </div>
 </section>
-<!-- newsletter:end -->
 
 <section id="about" style="border-top: 1px solid #111111">
 <div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px 64px">
