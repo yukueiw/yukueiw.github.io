@@ -1,3 +1,4 @@
+html { scroll-padding-top: 72px; }
 body { margin: 0; background: #ffffff; }
 .page {
   background: #ffffff; color: #111111;
@@ -8,7 +9,11 @@ a { color: #111111; text-decoration: none; }
 a:hover { color: #555555; }
 :focus-visible { outline: 2px solid #111111; outline-offset: 4px; }
 footer :focus-visible { outline-color: #ffffff; }
+header { position: sticky; top: 0; z-index: 10; background: #ffffff; }
 @media (max-width: 640px) {
+  html { scroll-padding-top: 90px; }
+  header nav { padding: 4px 32px !important; gap: 0 24px !important; }
+  header .site-name { min-height: 36px !important; }
   .site-name { order: -1; flex: 1 0 100%; }
   .nav-set { gap: 16px !important; letter-spacing: 0.08em; }
 }
