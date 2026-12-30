@@ -4,9 +4,14 @@ My portfolio website, served by GitHub Pages at https://yukueiw.github.io. It is
 
 - `index.html`: homepage
 - `projects/`: one page per project
+- `newsletter/`: Said & Done, one page per issue plus the list of all issues
 - `images/`: covers and charts
 - `styles.css`: fonts, colors and phone layout shared by every page
 - `craps.html`: dice game simulator from the earlier version of this site
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 
 Every page except `craps.html` carries the Google Analytics tag. Copy it from the top of an existing page when adding a new one.
+
+## Homepage Writing section
+
+It has one row per type of writing, and each row shows only the latest piece. To publish a newsletter issue, update the link, headline and date between the `latest-issue` comments in `index.html`, and add the issue to `newsletter/index.html`. Don't add a separate newsletter section to the homepage.
