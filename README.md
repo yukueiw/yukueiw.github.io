@@ -8,6 +8,7 @@ My portfolio website, served by GitHub Pages at https://yukueiw.github.io. It is
 - `images/`: covers and charts
 - `images/logo.svg`: header logo, Barlow Condensed SemiBold in the same box as the Said & Done logo
 - `styles.css`: fonts, colors and phone layout shared by every page
+- When `styles.css` changes, change the `?v=` value in its link on every page, so browsers don't pair a new page with the old saved stylesheet
 - `craps.html`: dice game simulator from the earlier version of this site
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 
