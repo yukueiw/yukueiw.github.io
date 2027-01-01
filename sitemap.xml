@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://yukueiw.github.io/</loc></url>
+  <url><loc>https://yukueiw.github.io/projects/aquaaudit.html</loc></url>
+  <url><loc>https://yukueiw.github.io/projects/chasegrowth.html</loc></url>
+  <url><loc>https://yukueiw.github.io/projects/expenditure-explorer.html</loc></url>
+  <url><loc>https://yukueiw.github.io/projects/visuretail.html</loc></url>
+  <url><loc>https://yukueiw.github.io/projects/wine-quality.html</loc></url>
+  <url><loc>https://yukueiw.github.io/newsletter/</loc></url>
+  <!-- Newsletter issues, newest first: add each new issue on the line below -->
+  <url><loc>https://yukueiw.github.io/newsletter/2027-01-01.html</loc></url>
+  <url><loc>https://yukueiw.github.io/newsletter/2026-12-31.html</loc></url>
+  <url><loc>https://yukueiw.github.io/newsletter/2026-12-29.html</loc></url>
+</urlset>
