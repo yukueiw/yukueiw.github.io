@@ -6,6 +6,7 @@ My portfolio website, served by GitHub Pages at https://yukueiw.github.io. It is
 - `projects/`: one page per project
 - `newsletter/`: Said & Done, one page per issue plus the list of all issues
 - `images/`: covers and charts
+- `images/logo.svg`: header logo, Barlow Condensed SemiBold in the same box as the Said & Done logo
 - `styles.css`: fonts, colors and phone layout shared by every page
 - `craps.html`: dice game simulator from the earlier version of this site
 - `.nojekyll`: tells GitHub Pages to serve the files as they are

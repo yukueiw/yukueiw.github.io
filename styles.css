@@ -10,10 +10,20 @@ a:hover { color: #555555; }
 :focus-visible { outline: 2px solid #111111; outline-offset: 4px; }
 footer :focus-visible { outline-color: #ffffff; }
 header { position: sticky; top: 0; z-index: 10; background: #ffffff; }
+.site-name img { display: block; width: auto; height: 38px; }
+/* Homepage sections with a narrow left column: Writing, About, Certificates */
+.split { display: grid; gap: 32px 64px; }
+.portrait { width: 240px; }
+@media (min-width: 860px) {
+  .split { grid-template-columns: 300px minmax(0, 1fr); }
+  .portrait { width: 300px; }
+  #writing li:first-child a { padding-top: 12px !important; }
+}
 @media (max-width: 640px) {
   html { scroll-padding-top: 90px; }
   header nav { padding: 4px 32px !important; gap: 0 24px !important; }
   header .site-name { min-height: 36px !important; }
+  .site-name img { height: 30px; }
   .site-name { order: -1; flex: 1 0 100%; }
   .nav-set { gap: 16px !important; letter-spacing: 0.08em; }
 }
